@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200" height="150">
+  <!-- Sun -->
+  <circle cx="130" cy="50" r="30" fill="#FBBF24" />
+  <line x1="130" y1="10" x2="130" y2="0" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+  <line x1="130" y1="90" x2="130" y2="100" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+  <line x1="90" y1="50" x2="80" y2="50" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+  <line x1="170" y1="50" x2="180" y2="50" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+  <line x1="102" y1="22" x2="95" y2="15" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+  <line x1="158" y1="78" x2="165" y2="85" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+  <line x1="102" y1="78" x2="95" y2="85" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+  <line x1="158" y1="22" x2="165" y2="15" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+  <!-- Cloud -->
+  <ellipse cx="80" cy="85" rx="40" ry="25" fill="#E5E7EB"/>
+  <ellipse cx="55" cy="95" rx="30" ry="20" fill="#E5E7EB"/>
+  <ellipse cx="105" cy="95" rx="30" ry="20" fill="#E5E7EB"/>
+  <rect x="55" y="85" width="50" height="25" fill="#E5E7EB"/>
+  <!-- Rain drops -->
+  <line x1="60" y1="115" x2="55" y2="130" stroke="#60A5FA" stroke-width="2" stroke-linecap="round"/>
+  <line x1="80" y1="115" x2="75" y2="130" stroke="#60A5FA" stroke-width="2" stroke-linecap="round"/>
+  <line x1="100" y1="115" x2="95" y2="130" stroke="#60A5FA" stroke-width="2" stroke-linecap="round"/>
+</svg>
